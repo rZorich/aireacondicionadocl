@@ -1,16 +1,175 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
 
+const title =
+  "Instalación, mantención y reparación de aire acondicionado en Santiago | SuperClima";
+
+const description =
+  "SuperClima ofrece instalación, mantención y reparación de aire acondicionado y calefacción en Santiago, Valparaíso y Rancagua. Climatización para todo el año, hogares y empresas.";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout {title} {description}>
+  <section class="bg-gradient-to-b from-sky-50 to-slate-50">
+    <div class="mx-auto max-w-6xl px-4 py-12 lg:py-20 grid gap-10 lg:grid-cols-2 items-center">
+      <div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight">
+          Aire acondicionado y calefacción profesional
+        </h1>
+        <p class="mt-4 text-base sm:text-lg text-slate-700">
+          En <strong>SuperClima</strong> nos encargamos de la
+          <strong>instalación, mantención y reparación de aire acondicionado y sistemas de calefacción</strong>
+          para que tu hogar u oficina estén cómodos todo el año.
+        </p>
+
+        <ul class="mt-6 space-y-2 text-sm sm:text-base text-slate-700">
+          <li>• Instalación profesional de aire acondicionado split e inverter</li>
+          <li>• Mantenciones preventivas y correctivas</li>
+          <li>• Reparación de fallas, goteos y problemas de rendimiento</li>
+          <li>• Soluciones de calefacción eficientes para invierno</li>
+          <li>• Atención a hogares, pymes y empresas</li>
+        </ul>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a
+            href="https://wa.me/56912345678"
+            class="inline-flex items-center justify-center rounded-full bg-sky-600 px-6 py-3 text-sm font-semibold text-white shadow-md hover:bg-sky-700 transition-colors"
+          >
+            Cotizar por WhatsApp
+          </a>
+          <a
+            href="/contacto"
+            class="inline-flex items-center justify-center rounded-full border border-sky-600 px-6 py-3 text-sm font-semibold text-sky-700 hover:bg-sky-50 transition-colors"
+          >
+            Solicitar visita técnica
+          </a>
+        </div>
+
+        <p class="mt-4 text-xs text-slate-500">
+          Respuesta rápida y profesional, trabajos garantizados.
+        </p>
+      </div>
+
+      <div class="relative">
+        <div class="aspect-[4/3] rounded-2xl bg-white shadow-lg border border-slate-200 overflow-hidden flex items-center justify-center">
+          <p class="px-6 text-center text-sm text-slate-600">
+            Aquí luego puedes poner una foto real de una instalación de aire acondicionado o un montaje de
+            “antes / después”. Por ahora dejamos este espacio como imagen de referencia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* Bloque verano/invierno */}
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <h2 class="text-2xl font-bold text-slate-900 mb-6">
+      Climatización para verano e invierno
+    </h2>
+    <div class="grid gap-6 md:grid-cols-2">
+      <div class="rounded-2xl border border-sky-100 bg-white p-6 shadow-sm">
+        <h3 class="text-xl font-semibold text-slate-900 mb-2">
+          Verano: aire acondicionado
+        </h3>
+        <p class="text-sm text-slate-700 mb-3">
+          Instalamos y mantenemos equipos de aire acondicionado split e inverter para que tu casa u oficina
+          se mantengan frescas en los días más calurosos.
+        </p>
+        <ul class="text-sm text-slate-700 space-y-1">
+          <li>• Instalación de equipos split muro</li>
+          <li>• Mantención y limpieza de filtros y serpentines</li>
+          <li>• Reparación de fallas (no enfría, goteos, ruidos)</li>
+        </ul>
+        <a href="/instalacion-aire-acondicionado" class="mt-4 inline-block text-sm font-semibold text-sky-700 hover:text-sky-900">
+          Ver servicios de aire acondicionado →
+        </a>
+      </div>
+
+      <div class="rounded-2xl border border-amber-100 bg-white p-6 shadow-sm">
+        <h3 class="text-xl font-semibold text-slate-900 mb-2">
+          Invierno: calefacción eficiente
+        </h3>
+        <p class="text-sm text-slate-700 mb-3">
+          Te ayudamos a elegir y mantener sistemas de calefacción más eficientes y seguros para el invierno,
+          como bombas de calor y soluciones eléctricas.
+        </p>
+        <ul class="text-sm text-slate-700 space-y-1">
+          <li>• Asesoría en elección de sistemas de calefacción</li>
+          <li>• Instalación de soluciones frío/calor</li>
+          <li>• Mantenciones y revisiones de seguridad</li>
+        </ul>
+        <a href="/instalacion-calefaccion" class="mt-4 inline-block text-sm font-semibold text-amber-700 hover:text-amber-900">
+          Ver servicios de calefacción →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {/* Zonas de cobertura + empresas */}
+  <section class="mx-auto max-w-6xl px-4 py-12 grid gap-8 md:grid-cols-2">
+    <div>
+      <h2 class="text-2xl font-bold text-slate-900 mb-3">
+        Zonas de cobertura
+      </h2>
+      <p class="text-sm text-slate-700 mb-3">
+        Atendemos en toda la Región Metropolitana (Santiago y alrededores), Quinta (Valparaíso) y Sexta región (Rancagua).
+      </p>
+    </div>
+
+    <div>
+      <h2 class="text-2xl font-bold text-slate-900 mb-3">
+        Climatización para empresas
+      </h2>
+      <p class="text-sm text-slate-700 mb-3">
+        Diseñamos y ejecutamos soluciones de climatización para oficinas, locales comerciales, clínicas,
+        laboratorios, bodegas y más. También ofrecemos contratos de mantención programada.
+      </p>
+      <ul class="text-sm text-slate-700 space-y-1">
+        <li>• Visitas técnicas y levantamiento en terreno</li>
+        <li>• Informes de estado de equipos</li>
+        <li>• Planes de mantención a medida</li>
+        <li>• Atención prioritaria en emergencias</li>
+      </ul>
+      <a href="/climatizacion-para-empresas" class="mt-4 inline-block text-sm font-semibold text-sky-700 hover:text-sky-900">
+        Más información para empresas →
+      </a>
+    </div>
+  </section>
+
+  {/* Preguntas frecuentes */}
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <h2 class="text-2xl font-bold text-slate-900 mb-4">
+      Preguntas frecuentes
+    </h2>
+    <div class="space-y-4 text-sm text-slate-700">
+      <details class="rounded-lg border border-slate-200 bg-white p-4">
+        <summary class="font-semibold cursor-pointer">
+          ¿Cada cuánto debo hacer la mantención de mi aire acondicionado?
+        </summary>
+        <p class="mt-2">
+          En uso residencial normal recomendamos una mantención completa al menos una vez al año. En oficinas
+          o locales comerciales, donde el equipo trabaja muchas horas al día, es ideal cada seis meses.
+        </p>
+      </details>
+
+      <details class="rounded-lg border border-slate-200 bg-white p-4">
+        <summary class="font-semibold cursor-pointer">
+          ¿Cuánto demora la instalación de un aire acondicionado split?
+        </summary>
+        <p class="mt-2">
+          La mayoría de las instalaciones residenciales se realizan en unas 3 a 4 horas, dependiendo de la
+          complejidad del lugar, el recorrido de cañerías y la disponibilidad de puntos eléctricos.
+        </p>
+      </details>
+
+      <details class="rounded-lg border border-slate-200 bg-white p-4">
+        <summary class="font-semibold cursor-pointer">
+          ¿Ofrecen garantía por la instalación o reparación?
+        </summary>
+        <p class="mt-2">
+          Sí. Todas nuestras instalaciones y reparaciones incluyen garantía por escrito, la cual queda
+          detallada en tu orden de trabajo.
+        </p>
+      </details>
+    </div>
+  </section>
+</BaseLayout>

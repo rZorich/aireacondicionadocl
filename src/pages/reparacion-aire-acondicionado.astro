@@ -1,0 +1,187 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title =
+  "Reparación de aire acondicionado en Santiago | SuperClima";
+
+const description =
+  "Servicio técnico de reparación de aire acondicionado split e inverter en Santiago. Diagnóstico de fallas, goteos, ruidos y bajo rendimiento para hogares y empresas.";
+---
+
+<BaseLayout {title} {description}>
+  <section class="bg-gradient-to-b from-rose-50/60 to-slate-50">
+    <div class="mx-auto max-w-6xl px-4 py-10 lg:py-16">
+      <div class="max-w-3xl">
+        <p class="text-xs font-semibold uppercase tracking-wide text-rose-700">
+          Servicio técnico
+        </p>
+        <h1 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+          Reparación de aire acondicionado en Santiago
+        </h1>
+        <p class="mt-4 text-sm sm:text-base text-slate-700">
+          Si tu <strong>aire acondicionado no enfría, gotea, hace ruidos extraños o marca error</strong>,
+          en <strong>SuperClima</strong> contamos con servicio técnico para
+          <strong>reparación de equipos split e inverter</strong> en la Región Metropolitana (Santiago y alrededores), Quinta (Valparaíso) y Sexta región (Rancagua).
+        </p>
+      </div>
+
+      <div class="mt-8 grid gap-6 lg:grid-cols-[2fr,1.4fr] items-start">
+        {/* Columna izquierda */}
+        <div class="space-y-8">
+          {/* Fallas más comunes */}
+          <div class="rounded-2xl border border-rose-100 bg-white p-6 shadow-sm">
+            <h2 class="text-xl font-semibold text-slate-900 mb-3">
+              Fallas comunes del aire acondicionado
+            </h2>
+            <p class="text-sm text-slate-700 mb-3">
+              Atendemos la mayoría de las fallas típicas en equipos residenciales y de oficina:
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700">
+              <li>• El equipo no enfría o enfría muy poco.</li>
+              <li>• Sale aire pero sin suficiente potencia.</li>
+              <li>• Goteo de agua por la unidad interior.</li>
+              <li>• Ruidos extraños o vibraciones inusuales.</li>
+              <li>• Malos olores al encender el equipo.</li>
+              <li>• Mensajes de error en el control o en la unidad.</li>
+              <li>• Equipo se congela o se apaga solo.</li>
+            </ul>
+          </div>
+
+          {/* Cómo trabajamos la reparación */}
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 class="text-xl font-semibold text-slate-900 mb-3">
+              ¿Cómo funciona el servicio de reparación?
+            </h2>
+            <ol class="list-decimal list-inside space-y-2 text-sm text-slate-700">
+              <li>
+                <strong>Contacto inicial:</strong> nos cuentas el tipo de falla, el modelo del equipo
+                y la comuna donde se encuentra.
+              </li>
+              <li>
+                <strong>Agendamos la visita:</strong> coordinamos día y horario para revisar el equipo
+                en terreno.
+              </li>
+              <li>
+                <strong>Diagnóstico:</strong> revisamos el equipo, buscamos la causa del problema y
+                te explicamos las opciones de reparación.
+              </li>
+              <li>
+                <strong>Presupuesto:</strong> te indicamos el costo estimado antes de realizar el trabajo.
+              </li>
+              <li>
+                <strong>Reparación y pruebas:</strong> realizamos la reparación acordada y probamos el
+                equipo para verificar su correcto funcionamiento.
+              </li>
+            </ol>
+          </div>
+
+          {/* Casos en que conviene reemplazar */}
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 class="text-xl font-semibold text-slate-900 mb-3">
+              ¿Conviene reparar o cambiar el equipo?
+            </h2>
+            <p class="text-sm text-slate-700 mb-2">
+              En algunos casos, especialmente en equipos muy antiguos o con múltiples fallas, puede
+              ser más conveniente evaluar el cambio por un equipo nuevo de mejor rendimiento.
+            </p>
+            <p class="text-sm text-slate-700">
+              Durante la visita podemos orientarte sobre las alternativas y ayudarte a decidir qué
+              opción es más razonable según el estado del equipo, su antigüedad y el uso que le das.
+            </p>
+          </div>
+        </div>
+
+        {/* Columna derecha: CTA */}
+        <aside class="space-y-6">
+          <div class="rounded-2xl border border-rose-200 bg-white p-6 shadow-md">
+            <h2 class="text-lg font-semibold text-slate-900 mb-2">
+              Agenda la revisión de tu aire acondicionado
+            </h2>
+            <p class="text-sm text-slate-700 mb-4">
+              Escríbenos con una breve descripción de la falla, el tipo de equipo y la comuna donde se
+              encuentra. Coordinaremos una visita técnica para diagnosticar el problema.
+            </p>
+            <div class="flex flex-col gap-3">
+              <a
+                href="https://wa.me/56912345678?text=Hola%20Clima%20Profesional,%20tengo%20un%20aire%20acondicionado%20con%20falla%20y%20quiero%20cotizar%20la%20reparaci%C3%B3n."
+                class="inline-flex items-center justify-center rounded-full bg-rose-600 px-5 py-3 text-sm font-semibold text-white shadow-md hover:bg-rose-700 transition-colors"
+              >
+                Consultar por WhatsApp
+              </a>
+              <a
+                href="/contacto"
+                class="inline-flex items-center justify-center rounded-full border border-rose-600 px-5 py-3 text-sm font-semibold text-rose-700 hover:bg-rose-50 transition-colors"
+              >
+                Enviar formulario de contacto
+              </a>
+            </div>
+            <p class="mt-3 text-xs text-slate-500">
+              Atención en Santiago y comunas aledañas, según disponibilidad de agenda.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-slate-900 text-slate-50 p-6">
+            <h3 class="text-base font-semibold mb-2">
+              Servicio técnico para hogares y empresas
+            </h3>
+            <ul class="space-y-1 text-xs">
+              <li>• Equipos split muro e inverter.</li>
+              <li>• Departamentos, casas, oficinas y locales.</li>
+              <li>• Diagnóstico y reparación en terreno.</li>
+              <li>• Orientación en mantención y buen uso del equipo.</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-6">
+            <h3 class="text-base font-semibold text-slate-900 mb-2">
+              Recomendaciones antes de la visita
+            </h3>
+            <ul class="space-y-1 text-sm text-slate-700">
+              <li>• Tener a mano el modelo o una foto de la etiqueta del equipo.</li>
+              <li>• Indicar si la falla es constante o ocurre en ciertos momentos.</li>
+              <li>• Señalar si el equipo ha sido reparado anteriormente.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  {/* Preguntas frecuentes */}
+  <section class="mx-auto max-w-6xl px-4 pb-12">
+    <h2 class="text-2xl font-bold text-slate-900 mb-4">
+      Preguntas frecuentes sobre la reparación de aire acondicionado
+    </h2>
+    <div class="space-y-4 text-sm text-slate-700">
+      <details class="rounded-lg border border-slate-200 bg-white p-4">
+        <summary class="font-semibold cursor-pointer">
+          ¿Pueden reparar cualquier marca de aire acondicionado?
+        </summary>
+        <p class="mt-2">
+          Trabajamos con la mayoría de las marcas presentes en el mercado residencial y comercial ligero.
+          Si tienes dudas, puedes enviarnos una foto del equipo o modelo por WhatsApp para confirmarlo.
+        </p>
+      </details>
+
+      <details class="rounded-lg border border-slate-200 bg-white p-4">
+        <summary class="font-semibold cursor-pointer">
+          ¿La visita técnica tiene un costo?
+        </summary>
+        <p class="mt-2">
+          Sí, normalmente la visita técnica tiene un valor asociado que se informa al momento de agendar.
+          En algunos casos puede descontarse total o parcialmente si aceptas el presupuesto de reparación.
+        </p>
+      </details>
+
+      <details class="rounded-lg border border-slate-200 bg-white p-4">
+        <summary class="font-semibold cursor-pointer">
+          ¿Cuánto demora la reparación?
+        </summary>
+        <p class="mt-2">
+          Depende del tipo de falla. Algunas reparaciones simples pueden resolverse en la misma visita;
+          otras pueden requerir repuestos específicos y una segunda visita.
+        </p>
+      </details>
+    </div>
+  </section>
+</BaseLayout>

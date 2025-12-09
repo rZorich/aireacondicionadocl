@@ -1,0 +1,39 @@
+---
+const navItems = [
+  { href: "/", label: "Inicio" },
+  { href: "/instalacion-aire-acondicionado", label: "Instalación" },
+  { href: "/mantencion-aire-acondicionado", label: "Mantención" },
+  { href: "/reparacion-aire-acondicionado", label: "Reparación" },
+  { href: "/climatizacion-para-empresas", label: "Empresas" },
+  { href: "/contacto", label: "Contacto" },
+];
+---
+
+<header class="border-b border-slate-200 bg-white/90 backdrop-blur">
+  <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+    <a href="/" class="flex items-center">
+        <img src="/Logo_Superclima_webp.webp" 
+            alt="SuperClima Soluciones en Climatización" 
+            class="h-auto w-48 max-w-full">
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+      {navItems.map((item) => (
+        <a
+          href={item.href}
+          class="hover:text-sky-700 transition-colors"
+        >
+          {item.label}
+        </a>
+      ))}
+    </nav>
+
+    <a
+      href="https://wa.me/56912345678"
+      class="hidden sm:inline-flex items-center rounded-full border border-sky-600 bg-sky-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-sky-700 transition-colors"
+    >
+      Cotizar por WhatsApp
+    </a>
+  </div>
+</header>
+

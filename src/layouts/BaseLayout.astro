@@ -1,0 +1,38 @@
+---
+import "../styles/global.css";  // 👈 ESTA LÍNEA ES CLAVE
+
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+const {
+  title = "SuperClima | Aire acondicionado y calefacción en Santiago",
+  description = "SuperClima: instalación, mantención y reparación de aire acondicionado y calefacción en Santiago y alrededores. Climatización para todo el año, hogares y empresas.",
+} = Astro.props;
+
+const url = new URL(Astro.url, "https://aireacondicionadocl.cl");
+---
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href={url.href} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url.href} />
+    <meta property="og:site_name" content="SuperClima" />
+
+    <link rel="icon" href="/favicon.ico" />
+  </head>
+  <body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+    <Header />
+    <main class="flex-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
