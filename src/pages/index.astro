@@ -13,7 +13,7 @@ const description =
     <div class="mx-auto max-w-6xl px-4 py-12 lg:py-20 grid gap-10 lg:grid-cols-2 items-center">
       <div>
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight">
-          Aire acondicionado y calefacción profesional
+          Expertos en Aire acondicionado y Calefacción 
         </h1>
         <p class="mt-4 text-base sm:text-lg text-slate-700">
           En <strong>SuperClima</strong> nos encargamos de la
@@ -50,13 +50,41 @@ const description =
       </div>
 
       <div class="relative">
-        <div class="aspect-[4/3] rounded-2xl bg-white shadow-lg border border-slate-200 overflow-hidden flex items-center justify-center">
-          <p class="px-6 text-center text-sm text-slate-600">
-            Aquí luego puedes poner una foto real de una instalación de aire acondicionado o un montaje de
-            “antes / después”. Por ahora dejamos este espacio como imagen de referencia.
-          </p>
-        </div>
+        <figure
+          class="aspect-[4/3] rounded-2xl bg-white shadow-lg border border-slate-200 overflow-hidden"
+        >
+          <picture>
+            <!-- Versión WebP (más ligera) -->
+            <source
+              srcset="/aire-acondicionado-1.webp"
+              type="image/webp"
+            />
+            <!-- Versión JPG/PNG de respaldo -->
+            <source
+              srcset="/aire-acondicionado-1.jpg"
+              type="image/jpeg"
+            />
+
+            <img
+              src="/aire-acondicionado-1.webp"
+              alt="Aire acondicionado y Calefacción para empresas y casas"
+              class="h-full w-full object-cover"
+              width="1200"
+              height="1200"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+              sizes="(min-width: 1024px) 600px, 100vw"
+            />
+          </picture>
+
+          <!-- Solo para accesibilidad (no se ve en pantalla) -->
+          <figcaption class="sr-only">
+            Fotografía de una instalación profesional de aire acondicionado terminada.
+          </figcaption>
+        </figure>
       </div>
+
     </div>
   </section>
 
